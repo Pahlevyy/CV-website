@@ -1,15 +1,17 @@
-- [x] Tambahkan media queries untuk responsivitas mobile di style.css
-- [x] Sesuaikan hero section untuk mobile
-- [x] Sesuaikan carousel untuk mobile
-- [x] Sesuaikan skills section untuk mobile
-- [x] Test responsivitas
-- [x] Buat ulang script.js yang hilang
-- [x] Tambahkan filter portfolio dengan animasi
-- [x] Tambahkan zoom gambar untuk portfolio
-- [x] Tambahkan smooth scrolling untuk navbar
-- [x] Tambahkan animasi scroll (fade in)
-- [x] Tambahkan validasi form kontak
-- [x] Tambahkan typing effect untuk hero text
-- [x] Tambahkan animasi skill boxes
-- [x] Tambahkan efek navbar background on scroll
-- [x] Tambahkan loading animation
+# TODO: Update Hero Section for Profile Layout
+
+- [x] Create style.css file with styles for hero section
+- [x] Style .hero with background image
+- [x] Style .hero-content to center content vertically and horizontally
+- [x] Style .profile-img to be circular and centered
+- [x] Style .text-content to place name below image
+- [x] Test the layout in browser
+
+# TODO: Add Portfolio Section
+
+- [x] Update main navbar to include Portfolio link
+- [x] Add portfolio section with tabs (web, mobile, sertifikat)
+- [x] Implement web tab with portfolio items (image, description, button)
+- [x] Add placeholder content for mobile and sertifikat tabs
+- [ ] Add image zoom modal with blur background
+- [ ] Test the portfolio section and tabs
