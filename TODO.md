@@ -3,3 +3,13 @@
 - [x] Sesuaikan carousel untuk mobile
 - [x] Sesuaikan skills section untuk mobile
 - [x] Test responsivitas
+- [x] Buat ulang script.js yang hilang
+- [x] Tambahkan filter portfolio dengan animasi
+- [x] Tambahkan zoom gambar untuk portfolio
+- [x] Tambahkan smooth scrolling untuk navbar
+- [x] Tambahkan animasi scroll (fade in)
+- [x] Tambahkan validasi form kontak
+- [x] Tambahkan typing effect untuk hero text
+- [x] Tambahkan animasi skill boxes
+- [x] Tambahkan efek navbar background on scroll
+- [x] Tambahkan loading animation
