@@ -60,6 +60,26 @@ body {
     margin-bottom: 15px;
     font-weight: 600;
 }
+.info-section h5 {
+  font-weight: 600;
+  color: #333;
+}
+
+.info-section p {
+  color: #666;
+  font-size: 14px;
+}
+
+.progress-bar {
+  animation: load 2s ease-in-out;
+}
+
+@keyframes load {
+  from {
+    width: 0;
+  }
+}
+
 
 /* Footer */
 .footer {
