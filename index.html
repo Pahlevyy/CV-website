@@ -1,275 +1,299 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
-    <title>CV</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <link href="style.css" rel="stylesheet";>
-  </head>
-  <body>
-    <!--navbar-->
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top bg-transparent">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#">CV</a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav ms-auto">
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohammad Reza Pahlevy - Web Developer Portfolio</title>
+  
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Reza<span class="text-primary">Pahlevy</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto gap-2">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero d-flex align-items-center" id="home">
+    <div class="container text-center text-light">
+      <img src="./image/profil.jpg" alt="Mohammad Reza Pahlevy" class="profile-img mb-4">
+      <h1 class="fw-bold mb-2">Mohammad Reza Pahlevy</h1>
+      <p class="lead text-primary-light fw-semibold">Junior Web Developer & Computer Science Student</p>
+      <div class="mt-4">
+        <a href="#contact" class="btn btn-primary btn-lg rounded-pill me-2 px-4">Hubungi Saya</a>
+        <a href="https://drive.google.com/file/d/1Lhzx80T_5-8mxud_bUiHEB8cI6ZPT_8M/view?usp=sharing" target="_blank" class="btn btn-outline-light btn-lg rounded-pill px-4">Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About & Experience Section -->
+  <section class="py-5" id="about">
+    <div class="container py-4">
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100 custom-card p-4">
+            <h3 class="fw-bold text-primary mb-3"><i class="bi bi-person-fill me-2"></i>Tentang Saya</h3>
+            <p class="text-secondary">
+              Mahasiswa yang berdedikasi dan bersemangat tinggi di bidang web development. Memiliki pemahaman kuat mengenai dasar-dasar pemrograman web modern, logika berorientasi objek, serta antusias mempelajari teknologi baru untuk menghadirkan solusi digital yang responsif.
+            </p>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100 custom-card p-4">
+            <h3 class="fw-bold text-primary mb-3"><i class="bi bi-briefcase-fill me-2"></i>Pengalaman & Pelatihan</h3>
+            <p class="text-secondary">
+              Aktif mengikuti <strong>Bootcamp Intensive Web Development</strong> yang mengasah keahlian praktis dalam membangun aplikasi web dari *front-end* hingga *back-end* dasar, serta terbiasa berkolaborasi dalam menyelesaikan proyek riset/tugas.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Info Personal Grid -->
+      <div class="row text-center mt-5 g-3">
+        <div class="col-md-3 col-6">
+          <div class="info-box p-3">
+            <i class="bi bi-geo-alt fs-2 text-primary"></i>
+            <h6 class="fw-bold mt-2 mb-1">Lokasi</h6>
+            <small class="text-muted">Sidoarjo, Jawa Timur</small>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="info-box p-3">
+            <i class="bi bi-envelope fs-2 text-primary"></i>
+            <h6 class="fw-bold mt-2 mb-1">Email</h6>
+            <small class="text-muted">rezapahlevy@gmail.com</small>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="info-box p-3">
+            <i class="bi bi-telephone fs-2 text-primary"></i>
+            <h6 class="fw-bold mt-2 mb-1">Telepon</h6>
+            <small class="text-muted">+62 857-9055-9912</small>
+          </div>
+        </div>
+        <div class="col-md-3 col-6">
+          <div class="info-box p-3">
+            <i class="bi bi-mortarboard fs-2 text-primary"></i>
+            <h6 class="fw-bold mt-2 mb-1">Status</h6>
+            <small class="text-muted">Aktif / Student</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4">Portfolio & Sertifikat</h2>
+      
+      <ul class="nav nav-pills justify-content-center mb-4" id="portfolioTabs" role="tablist">
         <li class="nav-item">
-          <a class="nav-link active" aria-current="page" href="#home">Home</a>
+          <button class="nav-link active rounded-pill px-4" id="web-tab" data-bs-toggle="tab" data-bs-target="#web" type="button">Web Projects</button>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#pengalaman">Pengalaman</a>
+          <button class="nav-link rounded-pill px-4" id="mobile-tab" data-bs-toggle="tab" data-bs-target="#mobile" type="button">Mobile</button>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="#portfolio">Portfolio</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#kontak">Kontak</a>
+          <button class="nav-link rounded-pill px-4" id="sertifikat-tab" data-bs-toggle="tab" data-bs-target="#sertifikat" type="button">Sertifikat</button>
         </li>
       </ul>
-    </div>
-  </div>
-</nav>
-<!--navbar end-->
 
-<!--hero section-->
-
-<section class="hero" id="home">
-    <div class="hero-content">
-        <img src="./image/profil.jpg" alt="Foto Profil" class="profile-img">
-        <div class="text-content">
-            <h2 class="link"> <a href="https://drive.google.com/file/d/1pVnQhtRhWNlazucu-_6q7uqMdDbZVQss/view?usp=sharing" class="text-decoration-none text-light fw-bold">Mohammad Reza Pahlevy</a></h2>
-            <p style="color: rgb(255, 254, 254);" class="fw-bold"> Web Developer | Student</p>
-        </div>
-    </div>
-</section>
-
-  
-  <div class="row">
-    <div class="col-6">
-      <div class="card p-3 border-0">
-        <section class="content">
-    <h3>Tentang Saya</h3>
-    <p>Mahasiswa yang memiliki motivasi tinggi, mampu bekerja dalam tim, dan cepat beradaptasi dengan lingkungan baru. Siap berkontribusi secara optimal untuk mencapai tujuan perusahaan.</p>
-        </section>
-      </div>
-    </div>
-    <div class="col-6">
-      <div class="card p-3 border-0">
-          <section class="content" id="pengalaman">
-    <h3>Pengalaman</h3>
-    <p>Belum memiliki pengalaman kezrja, namun memiliki pengalaman dalam mengikuti bootcamp web development. Bootcamp ini memberikan dasar yang kuat dalam pengembangan web.</p>
-      </section>
-      </div>
-    </div>
-  </div>
-
-<!-- Portfolio Section -->
-<section id="portfolio" class="py-5">
-  <div class="container">
-    <h2 class="text-center mb-4">Portfolio</h2>
-    <ul class="nav nav-tabs justify-content-center" id="portfolioTabs" role="tablist">
-      <li class="nav-item" role="presentation">
-        <button class="nav-link active" id="web-tab" data-bs-toggle="tab" data-bs-target="#web" type="button" role="tab" aria-controls="web" aria-selected="true">Web</button>
-      </li>
-      <li class="nav-item" role="presentation">
-        <button class="nav-link" id="mobile-tab" data-bs-toggle="tab" data-bs-target="#mobile" type="button" role="tab" aria-controls="mobile" aria-selected="false">Mobile</button>
-      </li>
-      <li class="nav-item" role="presentation">
-        <button class="nav-link" id="sertifikat-tab" data-bs-toggle="tab" data-bs-target="#sertifikat" type="button" role="tab" aria-controls="sertifikat" aria-selected="false">Sertifikat</button>
-      </li>
-    </ul>
-    <div class="tab-content mt-4" id="portfolioTabsContent">
-      <div class="tab-pane fade show active" id="web" role="tabpanel" aria-labelledby="web-tab">
-        <div class="row">
-          <div class="col-md-4 mb-4">
-            <div class="card">
-              <img src="./image/1.jpg" class="card-img-top portfolio-img" alt="Project 1" onclick="openModal('./image/1.jpg')">
-              <div class="card-body">
-                <h5 class="card-title">Project Web 1</h5>
-                <p class="card-text">Website menjelaskan tentang struktur indonesia.</p>
-                <a href="https://pahlevyy.github.io/indonesia/" class="btn btn-primary">Kunjungi Website</a>
+      <div class="tab-content" id="portfolioTabsContent">
+        <!-- Tab Web -->
+        <div class="tab-pane fade show active" id="web">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card portfolio-card h-100 shadow-sm border-0">
+                <img src="./image/1.jpg" class="card-img-top portfolio-img" alt="Project Indonesia" onclick="openModal('./image/1.jpg')">
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fw-bold">Informasi Struktur Indonesia</h5>
+                  <p class="card-text text-secondary flex-grow-1">Platform edukasi mengenai struktur pemerintahan dan geografi Indonesia.</p>
+                  <a href="https://pahlevyy.github.io/indonesia/" target="_blank" class="btn btn-primary w-100 mt-2">Kunjungi Website</a>
+                </div>
               </div>
             </div>
-          </div>
-          <div class="col-md-4 mb-4">
-            <div class="card">
-              <img src="./image/5.jpg" class="card-img-top portfolio-img" alt="Project 2" onclick="openModal('./image/5.jpg')">
-              <div class="card-body">
-                <h5 class="card-title">Project Web 2</h5>
-                <p class="card-text">Website penjualan sepatu yang sangat banyak kurangnya.</p>
-                <a href="https://pahlevyy.github.io/website-sepatu/" class="btn btn-primary">Kunjungi Website</a>
+            <div class="col-md-4">
+              <div class="card portfolio-card h-100 shadow-sm border-0">
+                <img src="./image/5.jpg" class="card-img-top portfolio-img" alt="E-commerce Footwear" onclick="openModal('./image/5.jpg')">
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fw-bold">Footwear E-Commerce</h5>
+                  <p class="card-text text-secondary flex-grow-1">Website katalog toko sepatu online dengan tampilan responsif.</p>
+                  <a href="https://pahlevyy.github.io/website-sepatu/" target="_blank" class="btn btn-primary w-100 mt-2">Kunjungi Website</a>
+                </div>
               </div>
             </div>
-          </div>
-          <div class="col-md-4 mb-4">
-            <div class="card">
-              <img src="./image/cooming.avif" class="card-img-top portfolio-img" alt="Project 3" onclick="openModal('./image/')">
-              <div class="card-body">
-                <h5 class="card-title">Project Web 3</h5>
-                <p class="card-text">Project masih akan dibuat.</p>
-                <a href="#" class="btn btn-primary">Kunjungi Website</a>
+            <div class="col-md-4">
+              <div class="card portfolio-card h-100 shadow-sm border-0">
+                <img src="./image/parfum8.jpg" class="card-img-top portfolio-img" alt="E-commerce Footwear" onclick="openModal('./image/5.jpg')">
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fw-bold">Penjualan Parfum</h5>
+                  <p class="card-text text-secondary flex-grow-1">Website katalog toko parfume yang dilengkapi sistem CRUD dan siap di pergunakan jika perlu.</p>
+                  <a href="http://scentify.xo.je/" target="_blank" class="btn btn-primary w-100 mt-2">Kunjungi Website</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card portfolio-card h-100 shadow-sm border-0">
+                <img src="./image/cooming.avif" class="card-img-top portfolio-img" alt="Upcoming Project">
+                <div class="card-body d-flex flex-column">
+                  <h5 class="card-title fw-bold">Upcoming Project</h5>
+                  <p class="card-text text-secondary flex-grow-1">Proyek aplikasi berbasis web modern yang sedang dalam proses pengembangan.</p>
+                  <button class="btn btn-secondary w-100 mt-2" disabled>Dalam Proses</button>
+                </div>
               </div>
             </div>
           </div>
         </div>
-      </div>
-      <div class="tab-pane fade" id="mobile" role="tabpanel" aria-labelledby="mobile-tab">
-        <p>Konten untuk portfolio mobile akan ditambahkan di sini.</p>
-      </div>
-      <div class="tab-pane fade" id="sertifikat" role="tabpanel" aria-labelledby="sertifikat-tab">
-      <div class="row">
-       <div class="col-md-4 mb-4">
-            <div class="card">
-              <img src="./image/dasar javascript.jpeg" class="card-img-top portfolio-img" alt="Project 3" onclick="openModal('./image/dasar javascript.jpeg')">
-              <div class="card-body">
-                <a href="https://drive.google.com/file/d/1N6mkdpnaoInOpCxFm5wOhQj9pUwoiXEh/view?usp=sharing" class="btn btn-primary">lihat sertifikat</a>
+
+        <!-- Tab Mobile -->
+        <div class="tab-pane fade text-center py-5" id="mobile">
+          <p class="text-muted">Proyek aplikasi mobile akan segera ditampilkan di sini.</p>
+        </div>
+
+        <!-- Tab Sertifikat -->
+        <div class="tab-pane fade" id="sertifikat">
+          <div class="row g-4">
+            <div class="col-md-4">
+              <div class="card portfolio-card shadow-sm border-0">
+                <img src="./image/dasar javascript.jpeg" class="card-img-top portfolio-img" alt="Sertifikat JS" onclick="openModal('./image/dasar javascript.jpeg')">
+                <div class="card-body">
+                  <h6 class="fw-bold">Sertifikat Dasar JavaScript</h6>
+                  <a href="https://drive.google.com/file/d/1N6mkdpnaoInOpCxFm5wOhQj9pUwoiXEh/view?usp=sharing" target="_blank" class="btn btn-outline-primary btn-sm w-100 mt-2">Lihat Detail</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card portfolio-card shadow-sm border-0">
+                <img src="./image/pibiti.jpeg" class="card-img-top portfolio-img" alt="Sertifikat PIBITI" onclick="openModal('./image/pibiti.jpeg')">
+                <div class="card-body">
+                  <h6 class="fw-bold">Sertifikat PIBITI</h6>
+                  <a href="https://drive.google.com/file/d/1XMdaf_1NtU5Ny3JYtI16I_Vr16O3pRWJ/view?usp=sharing" target="_blank" class="btn btn-outline-primary btn-sm w-100 mt-2">Lihat Detail</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="card portfolio-card shadow-sm border-0">
+                <img src="./image/node js.jpeg" class="card-img-top portfolio-img" alt="Sertifikat Node.js" onclick="openModal('./image/node js.jpeg')">
+                <div class="card-body">
+                  <h6 class="fw-bold">Sertifikat Node.js</h6>
+                  <a href="https://drive.google.com/file/d/1VivRKMiTccC8VB5tHpUzbYssy1Cu6kvN/view?usp=sharing" target="_blank" class="btn btn-outline-primary btn-sm w-100 mt-2">Lihat Detail</a>
+                </div>
               </div>
             </div>
           </div>
-       <div class="col-md-4 mb-4">
-            <div class="card">
-              <img src="./image/pibiti.jpeg" class="card-img-top portfolio-img" alt="Project 3" onclick="openModal('./image/pibiti.jpeg')">
-              <div class="card-body">
-                <a href="https://drive.google.com/file/d/1XMdaf_1NtU5Ny3JYtI16I_Vr16O3pRWJ/view?usp=sharing" class="btn btn-primary">lihat sertifikat</a>
-              </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="py-5">
+    <div class="container max-width-md">
+      <h2 class="text-center fw-bold mb-4">Penguasaan Skill</h2>
+      <div class="skill-item mb-3">
+        <div class="d-flex justify-content-between mb-1 fw-semibold">
+          <span>HTML & HTML5</span>
+          <span>90%</span>
+        </div>
+        <div class="progress" style="height: 10px;">
+          <div class="progress-bar bg-danger" role="progressbar" style="width: 90%;"></div>
+        </div>
+      </div>
+      <div class="skill-item mb-3">
+        <div class="d-flex justify-content-between mb-1 fw-semibold">
+          <span>CSS & Bootstrap</span>
+          <span>80%</span>
+        </div>
+        <div class="progress" style="height: 10px;">
+          <div class="progress-bar bg-primary" role="progressbar" style="width: 80%;"></div>
+        </div>
+      </div>
+      <div class="skill-item mb-3">
+        <div class="d-flex justify-content-between mb-1 fw-semibold">
+          <span>JavaScript (ES6+)</span>
+          <span>70%</span>
+        </div>
+        <div class="progress" style="height: 10px;">
+          <div class="progress-bar bg-warning" role="progressbar" style="width: 70%;"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <h2 class="text-center fw-bold mb-4">Hubungi Saya</h2>
+          <form action="https://formsubmit.co/pahlevyygantengg@gmail.com" method="POST" class="custom-card p-4 shadow-sm">
+            <div class="mb-3">
+              <label for="name" class="form-label fw-semibold">Nama Lengkap</label>
+              <input type="text" name="name" class="form-control" id="name" required placeholder="Masukkan nama Anda">
             </div>
-          </div>
-       <div class="col-md-4 mb-4">
-            <div class="card">
-              <img src="./image/node js.jpeg" class="card-img-top portfolio-img" alt="Project 3" onclick="openModal('./image/node js.jpeg')">
-              <div class="card-body">
-                <a href="https://drive.google.com/file/d/1VivRKMiTccC8VB5tHpUzbYssy1Cu6kvN/view?usp=sharing" class="btn btn-primary">lihat sertifikat</a>
-              </div>
+            <div class="mb-3">
+              <label for="email" class="form-label fw-semibold">Alamat Email</label>
+              <input type="email" name="email" class="form-control" id="email" required placeholder="nama@email.com">
             </div>
-          </div>
+            <div class="mb-3">
+              <label for="message" class="form-label fw-semibold">Pesan</label>
+              <textarea name="message" class="form-control" id="message" rows="5" required placeholder="Tuliskan pesan Anda..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100 rounded-pill py-2 fw-semibold">Kirim Pesan</button>
+          </form>
+        </div>
       </div>
-      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- <div class="container">
-  <h2 class="text-center mb-4">Skill yang dikuasai</h2>
-</div> -->
-
-<h1 class="text-center mb-4 info-section mt-5">Informasi Pribadi</h1>
-
-<div class="container-my-5 info-section">
-  <div class="row text-center">
-    <div class="col-md-3 col-sm-6 mb-4">
-      <h5>Alamat</h5>
-      <p>Sidoarjo, Bumi Suko Indah Blok A2 No 19</p>
-    </div>
-    <div class="col-md-3 col-sm-6 mb-4">
-      <h5>Tempat / Tgl Lahir</h5>
-      <p>Sidoarjo, 12 Desember 2026</p>
-    </div>
-    <div class="col-md-3 col-sm-6 mb-4">
-      <h5>Email</h5>
-      <p>pahlevyygantengg@gmail.com</p>
-    </div>
-    <div class="col-md-3 col-sm-6 mb-4">
-      <h5>No. Telepon</h5>
-      <p>085790559912</p>
-    </div>
-  </div>
-</div>
-
-<div class="container">
-  <h2 class="text-center mb-4 mt-5">Skill yang dikuasai</h2>
-
-  <p>HTML</p>
-  <div class="progress mb-3 justify-content-between">
-    <div class="progress-bar bg-danger" style="width: 90%">90%</div>
-  </div>
-
-  <p>CSS</p>
-  <div class="progress mb-3">
-    <div class="progress-bar bg-primary" style="width: 80%">80%</div>
-  </div>
-
-  <p>JavaScript</p>
-  <div class="progress mb-3">
-    <div class="progress-bar bg-warning text-dark" style="width: 70%">70%</div>
-  </div>
-</div>
-
-
-<!-- Image Modal -->
-<div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalLabel" aria-hidden="true">
-  <div class="modal-dialog modal-dialog-centered modal-lg">
-    <div class="modal-content">
-      <div class="modal-body text-center">
-        <img id="modalImage" src="" alt="Zoomed Image" class="img-fluid">
+  <!-- Image Modal -->
+  <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-transparent border-0">
+        <div class="modal-body text-center p-0">
+          <img id="modalImage" src="" alt="Zoomed Image" class="img-fluid rounded shadow">
+        </div>
       </div>
     </div>
   </div>
-</div>
 
-<div class="container mt-5">
-  <div class="row justify-content-center">
-    <div class="col-md-6">
-      <h2 class="text-center mb-4">Hubungi saya</h2>
-
-      <form action="https://formsubmit.co/your-email@example.com" method="POST">
-        <div class="mb-3 text-start">
-          <label for="name" class="form-label">Nama Lengkap</label>
-          <input type="text" class="form-control" id="name" aria-describedby="name">
-        </div>
-        <div class="mb-3 text-start">
-          <label for="email" class="form-label">Email</label>
-          <input type="text" class="form-control" id="email" aria-describedby="email">
-        </div>
-        <div class="mb-3 text-start">
-        <label for="message" class="form-label">Pesan</label>
-        <textarea class="form-control" id="message" rows="6" placeholder="Tulis pesan kamu di sini..."></textarea>  
-        </div>
-
-
-        <!-- Tambah input lain di sini kalau perlu -->
-
-        <button type="submit" class="btn btn-primary w-100 bg-dark">Kirim</button>
-      </form>
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4">
+    <div class="container">
+      <p class="mb-2">© 2026 Mohammad Reza Pahlevy. All Rights Reserved.</p>
+      <div class="d-flex justify-content-center gap-3">
+        <a href="#" class="text-white fs-4 hover-icon" title="Github"><i class="bi bi-github"></i></a>
+        <a href="#" class="text-white fs-4 hover-icon" title="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="https://www.instagram.com/reezapahlevy_/" target="_blank" class="text-white fs-4 hover-icon" title="Instagram"><i class="bi bi-instagram"></i></a>
+      </div>
     </div>
-  </div>
-</div>
+  </footer>
 
-
-<!--hero ending-->
-
-<!--footer-->
-
-<footer class="footer bg-dark text-white text-center py-4 mt-5">
-
-  <p class="mb-3">© 2025 Rezpahllevy. All Rights Reserved.</p>
-
-  <!-- Ikon Sosial Media -->
-  <div class="d-flex justify-content-center gap-4">
-    <a href="#" class="footer-icon" title="Github">
-      <i class="bi bi-github"></i>
-    </a>
-    <a href="#" class="footer-icon" title="LinkedIn">
-      <i class="bi bi-linkedin"></i>
-    </a>
-    <a href="https://www.instagram.com/reezapahlevy_/" class="footer-icon" title="Instagram">
-      <i class="bi bi-instagram"></i>
-    </a>
-  </div>
-
-</footer>
-
-<!--footer ending-->
-
-
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-    <script src="script.js"></script>
-  </body>
+  <!-- Bootstrap & Script JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
 </html>

@@ -1,132 +1,91 @@
-/* General Styles */
-body {
-    font-family: 'Poppins', sans-serif;
-    margin: 0;
-    padding: 0;
+/* Styling Umum */
+html {
+  scroll-behavior: smooth;
 }
 
-/* Navbar */
-.navbar {
-    background-color: rgba(0, 0, 0, 0.8);
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+/* Custom Navbar Navbar dengan efek blur Glassmorphism */
+.custom-navbar {
+  background-color: rgba(15, 23, 42, 0.85) !important;
+  backdrop-filter: blur(10px);
+  transition: all 0.3s ease;
 }
 
 /* Hero Section */
 .hero {
-    background-image: url('./image/bg2.jpg');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    height: 60vh;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    color: white;
-    text-align: center;
-}
-
-.hero-content {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
+  background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.85)), url('./image/bg2.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 80vh;
 }
 
 .profile-img {
-    width: 150px;
-    height: 150px;
-    border-radius: 50%;
-    object-fit: cover;
-    margin-bottom: 20px;
-    border: 5px solid white;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
 }
 
-.text-content h2 {
-    margin: 0;
-    font-size: 2rem;
-    font-weight: 600;
+/* Card Modern */
+.custom-card {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
 }
 
-.text-content p {
-    margin: 10px 0 0 0;
-    font-size: 1.2rem;
+/* Info Box */
+.info-box {
+  background: #f8fafc;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
 }
 
-/* Content Sections */
-.content {
-    padding: 20px;
-}
-
-.content h3 {
-    margin-bottom: 15px;
-    font-weight: 600;
-}
-.info-section h5 {
-  font-weight: 600;
-  color: #333;
-}
-
-.info-section p {
-  color: #666;
-  font-size: 14px;
-}
-
-.progress-bar {
-  animation: load 2s ease-in-out;
-}
-
-@keyframes load {
-  from {
-    width: 0;
-  }
-}
-
-
-/* Footer */
-.footer {
-    background-color: #343a40;
-}
-
-.footer-icon {
-    color: white;
-    font-size: 1.5rem;
-    transition: color 0.3s;
-}
-
-.footer-icon:hover {
-    color: #007bff;
-}
-
-/* Portfolio */
+/* Portfolio Cards */
 .portfolio-img {
-    cursor: pointer;
-    transition: transform 0.3s;
-    height: 40vh;
-    object-fit: cover;
+  height: 200px;
+  object-fit: cover;
+  cursor: pointer;
+  transition: transform 0.3s ease;
 }
 
-.portfolio-img:hover {
-    transform: scale(1.05);
+.portfolio-card {
+  overflow: hidden;
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
-/* Modal Blur Effect */
+.portfolio-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+.portfolio-card:hover .portfolio-img {
+  transform: scale(1.05);
+}
+
+/* Effek Blur Pada Body Saat Modal Aktif */
 .modal-open-blur {
-    filter: blur(5px);
-    transition: filter 0.3s;
+  filter: blur(6px);
+  transition: filter 0.3s ease;
 }
 
-/* Responsive */
-@media (max-width: 768px) {
-    .hero {
-        height: 80vh;
-    }
-    .profile-img {
-        width: 120px;
-        height: 120px;
-    }
-    .text-content h2 {
-        font-size: 1.5rem;
-    }
-    .text-content p {
-        font-size: 1rem;
-    }
+/* Footer Icon Hover */
+.hover-icon {
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.hover-icon:hover {
+  color: #0d6efd !important;
+  transform: translateY(-3px);
+}
+
+.max-width-md {
+  max-width: 700px;
 }
