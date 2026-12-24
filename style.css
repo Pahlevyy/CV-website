@@ -1,91 +1,129 @@
-/* Styling Umum */
+/* ==========================================================================
+   Custom Styles & @media print
+   Tema: Personal CV & Portfolio Landing Page (Dark Mode)
+   ========================================================================== */
+
 html {
   scroll-behavior: smooth;
+  background-color: #090D16;
+  color: #F8FAFC;
 }
 
 body {
-  font-family: 'Poppins', sans-serif;
-  color: #333;
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: #090D16;
+  color: #F8FAFC;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
-/* Custom Navbar Navbar dengan efek blur Glassmorphism */
-.custom-navbar {
-  background-color: rgba(15, 23, 42, 0.85) !important;
-  backdrop-filter: blur(10px);
-  transition: all 0.3s ease;
+/* Subtle radial ambient glow behind Hero */
+.hero-glow {
+  background: radial-gradient(
+    ellipse 60% 50% at 50% 0%,
+    rgba(59, 130, 246, 0.14),
+    transparent 70%
+  );
 }
 
-/* Hero Section */
-.hero {
-  background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.85)), url('./image/bg2.jpg');
-  background-size: cover;
-  background-position: center;
-  min-height: 80vh;
+/* Active nav link indicator */
+.nav-link.active {
+  color: #F8FAFC;
 }
 
-.profile-img {
-  width: 160px;
-  height: 160px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 4px solid #fff;
-  box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+.nav-link.active::after {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 2px;
+  margin-top: 2px;
+  background-color: #3B82F6;
+  border-radius: 9999px;
 }
 
-/* Card Modern */
-.custom-card {
-  background: #ffffff;
-  border-radius: 12px;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
-}
+/* ==========================================================================
+   Media Query Print
+   Otomatis berubah menjadi latar putih & teks hitam saat dicetak / simpan PDF
+   ========================================================================== */
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
 
-/* Info Box */
-.info-box {
-  background: #f8fafc;
-  border-radius: 10px;
-  border: 1px solid #e2e8f0;
-}
+  html,
+  body {
+    background: #FFFFFF !important;
+    color: #111827 !important;
+    font-size: 11pt !important;
+    line-height: 1.45 !important;
+  }
 
-/* Portfolio Cards */
-.portfolio-img {
-  height: 200px;
-  object-fit: cover;
-  cursor: pointer;
-  transition: transform 0.3s ease;
-}
+  .no-print,
+  header,
+  #mobile-menu,
+  #copy-toast {
+    display: none !important;
+  }
 
-.portfolio-card {
-  overflow: hidden;
-  border-radius: 12px;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-}
+  .hero-glow {
+    background: none !important;
+  }
 
-.portfolio-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
-}
+  section {
+    padding-top: 14px !important;
+    padding-bottom: 14px !important;
+    border-color: #D1D5DB !important;
+  }
 
-.portfolio-card:hover .portfolio-img {
-  transform: scale(1.05);
-}
+  article,
+  .print-card {
+    background: #FFFFFF !important;
+    color: #111827 !important;
+    border: 1px solid #D1D5DB !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+  }
 
-/* Effek Blur Pada Body Saat Modal Aktif */
-.modal-open-blur {
-  filter: blur(6px);
-  transition: filter 0.3s ease;
-}
+  h1,
+  h2,
+  h3,
+  h4,
+  strong,
+  .text-ink,
+  .text-white {
+    color: #000000 !important;
+  }
 
-/* Footer Icon Hover */
-.hover-icon {
-  transition: color 0.3s ease, transform 0.3s ease;
-}
+  p,
+  li,
+  span,
+  a,
+  .text-muted,
+  .text-slate-300,
+  .text-slate-400 {
+    color: #374151 !important;
+  }
 
-.hover-icon:hover {
-  color: #0d6efd !important;
-  transform: translateY(-3px);
-}
+  .text-accent,
+  .text-blue-400 {
+    color: #1D4ED8 !important;
+  }
 
-.max-width-md {
-  max-width: 700px;
+  .print-badge {
+    background: #F3F4F6 !important;
+    color: #111827 !important;
+    border: 1px solid #D1D5DB !important;
+  }
+
+  img {
+    max-height: 130px !important;
+    border-color: #D1D5DB !important;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 9pt;
+    color: #4B5563;
+  }
 }
